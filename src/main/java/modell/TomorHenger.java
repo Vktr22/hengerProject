@@ -21,6 +21,15 @@ public class TomorHenger extends MertaniHenger{
        return fajSuly*terfogat();
     }
 
+    /*
+     @Override
+    public String toString() {
+        return "TomorHenger{" +
+                "fajSuly=" + fajSuly +
+                '}';
+    }
+    --------ez volt, ez lett:
+    * */
     @Override
     public String toString() {
         return "TomorHenger{" +
