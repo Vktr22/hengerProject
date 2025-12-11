@@ -12,4 +12,11 @@ public class LyukasHenger extends TomorHenger{
         super(sugar, magassag, 1);
         //this.falVast = falVast;
     }
+
+    @Override
+    public String toString() {
+        return "LyukasHenger{" +
+                "falVast=" + falVast +
+                '}';
+    }
 }

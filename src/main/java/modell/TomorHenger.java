@@ -10,6 +10,21 @@ public class TomorHenger extends MertaniHenger{
     }
 
     public TomorHenger(double sugar, double magassag) {
-        super(sugar, magassag);
+        this(sugar, magassag, 1);   //ITT CSAK THIS-T LEHET, NEM SUPERT mert itt az osztályon bellülit hívja, a super meg az őst
+    }
+
+    public double getFajSuly() {
+        return fajSuly;
+    }
+
+    public double suly(){
+       return fajSuly*terfogat();
+    }
+
+    @Override
+    public String toString() {
+        return "TomorHenger{" +
+                "fajSuly=" + fajSuly +
+                '}';
     }
 }

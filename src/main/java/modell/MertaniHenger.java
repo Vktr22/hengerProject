@@ -22,7 +22,15 @@ public class MertaniHenger {
         return magassag;
     }
 
-    public double terfogat(){return 0;}
+    public double terfogat(){
+        //r^2*pí
+        return Math.pow(sugar,2)*Math.PI*magassag;
+    }
+
+    public double suly(){
+        //r^2*pí
+        return 0;
+    }
 
     @Override
     public String toString() {
